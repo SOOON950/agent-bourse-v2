@@ -1,146 +1,15 @@
 {
   "initialized": true,
   "last_digest_date": "2026-12-08",
-  "orange_queue": [
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdTg0NDFCUm1Jc2tnSnZ5dkQwTHFJSHlEQVFtamxDamQwRTFPMHZSQ19pNVM5SW9ybG9vTXE5Q0ZXWXFkckhlNmJzb3RSZFE2LUJ3QXc4QkZyN1UwdHlCWGd4cFZDcUg2TjlBVmE2UW5oUWM5Z1ROdC15RlAwM0hJdmtGYmd1cG9SY0V1Zk1RX3c2REJnZTNoN2ZmUm5wSHE0WmU1d18tWFVlZDFSMkQ0Sk9sX1hjNmVOUjZKOEY1ekRfN0NOMURkTDNyeXlwOXU3?oc=5",
-      "nom": "Kalray",
-      "ticker": "ALKAL.PA",
-      "titre": "L'action Kalray flambe de 10 % en séance : un cours multiplié par trois en trois mois - Idéal Investisseur",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYXhmSWlyQUhmM1gwTzV3dUExc3lGTE1ZbmgtQXI3czNQY2VhdER5Ylh6eVNCY19nQ0dlV1MzNC1YcFlVMTJzMkptdHF3Q2ZDMUtUWmtxSGVrbXNzTW5QSDVvNkJvSHBqemlEcHQ5NTJjeVJKbU5sMmJBTTE2SGE1TVh1eEFKWVdUSXdha2RSdWkteGxWbkxVS3VtRzcyczNtR2VLMVhnSWc5RzVaX3EyMzhKem5JMzNYZXRjanVDWTJXQlE?oc=5",
-      "nom": "2CRSI",
-      "ticker": "AL2SI.PA",
-      "titre": "L'action 2CRSI revient sur ses 20,14 € du 3 décembre après un aller-retour - Idéal Investisseur",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQMDNGaUF4NmxvQl9vTjlDRmdRT3ZXWXhfUjhpbHh4Z2pBY0VGUmJ5ZmxqbnhseC16amhKZE5uRGJnOFJHbjQtLWdzNXNTbXNxSTdLV3VtNS1ldndMdnJNcHF0elNpM0w0d05uRGl1bWMwcmU0aHowNHFxZl9ZSmpfckZwWG9zOUUwdUI2YkVuUGhaejdIYU5IbWNRZ1d5c3NFUjVPRWZ5bW42TkRXdlBoVUJJWFhxVmpYSk9jQmFsQ2w5TmZlZWJtRWRBckdmRC1ycU1yWm1xZVpPQmhsVzVUbkQ1U0xYWlBnTDYyWWpwc0FueHlOR1BFbVhHWXhmcnoyRVRHWUZsU3pWLW1qQUc3WnJIN0RXWmNpckZBRmxRcGVtcHl4b09FSVlrZXI3cXJpOXFCVy1DTWpyUUVpTlZlMXJEX1U2VEZUUm5qSG12VzhSeDFTSmtVdFFMWUVyUlR5NjJV?oc=5",
-      "nom": "2CRSI",
-      "ticker": "AL2SI.PA",
-      "titre": "2crsi : Son action a pris plus de 3.000% en trois ans avec l'IA...Qui est 2CRSi, ce fabricant strasbourgeois de serveurs haute performance et économes en énergie pour les data centers? - BFM Bourse",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Iai05empDS0VnRDFOdUxRQk5lcU5UVHBqbmZ0ZmZiaEJZUGVhOWNjT01XYkp4MUdQNlhxekdkRTQ5WERyTkhNbUN0cnVtUTk5R0Zsb05pZG13WG9vMXdN?oc=5",
-      "nom": "2CRSI",
-      "ticker": "AL2SI.PA",
-      "titre": "Action 2CRSi : faut-il encore investir après son envolée en Bourse ? - Cafédelabourse",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNanloenFoQlNSZGxZMUxDcGswaWFNMF9rNTFreVlKRlo5RjdYdENZTnlmLVFMVzhOWktnVzgxRGxia0NrNUY1Y2MzU2ljSk5JXzVYNVpHTHlXUWlGVk90OEUtUko0NEpoajRndTJ1SjhWZWRjX0VXWWlJZzBqNUFSWERxM3pHVmFicmppa2hoQW0zOV9UMlNRNFF1b1FxTXh0VnpQTUJjN1pWUQ?oc=5",
-      "nom": "2CRSI",
-      "ticker": "AL2SI.PA",
-      "titre": "L'action 2CRSI cède 2,5 % mais garde +13 % sur une semaine - Idéal Investisseur",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3M0WEFkZXNUSUtyQkl5VmtBMmZjcWdaaGJ4WG1ZdVJxTFZPOUlYOFJhd0VNMXN5cFo0US1tVm5qS2dHSDA2NzFEdGFTQ1dUM1lhOFJnWi10WjkxMWpmTzNMUG8xdTM5R3g5YmQ2VXNWQ1B5S2FiWUFtclpHR3ZNLVlXVW5OcllDNmJQdFhUakl5UUNnN01GRV9KX2dFenFYR2sxWkNDTlZxck1zZXlWZHNLZlhCbGM?oc=5",
-      "nom": "2CRSI",
-      "ticker": "AL2SI.PA",
-      "titre": "L'action 2CRSI reprend 40 % en une semaine mais marque une pause - Idéal Investisseur",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ0YtWl9BOEpXWUZHOTJselUwRGc4cmVOZy1QMmczaEZPSGtQNGM1UncwWmlpT09pWF8yRF9WQU9nNVdBN090ZXpwWU84OHpDTG9sN2RhdDJWaG1xYXNxZ0w5QTRXY1F5TTZja0dsWFR4MHQtbUtzU2FhR0RhZk5rckFNamlZcnhvb0VhUktKRkp5MldyajNoVXBrUVg4dTZNNHgtbUFwV2oyRW13RjhyNjlYWEUzQ205WkE?oc=5",
-      "nom": "2CRSI",
-      "ticker": "AL2SI.PA",
-      "titre": "L'action 2CRSI prolonge son rebond, portée par 460 M$ de commandes - Idéal Investisseur",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPelBaZ01tTE9lLWtCSk1pZXUwWHBraGJQME9lQ1oxMXFCa2RtS256ODRJNldyZVVxUnd6ejZweF9hUmhON3FmdkMwdUFySUppVzE0UnVPcVhka1A1MDdiRWVYV0VMNnpQTXFBbjREdUNNdnJhNHZZZnh0QXNxby1QRkVzRC1CRWc3LUVJaEFzTTZoTnZlRWhfUEFESWxQYS0ybmVYMU0xM0VSaEZpSnhfa0hISHNjZ2w2?oc=5",
-      "nom": "2CRSI",
-      "ticker": "AL2SI.PA",
-      "titre": "L'action 2CRSI signe +32 % en une semaine après 460 M$ de commandes - Idéal Investisseur",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMC13TER3WTU4dEhyWkpMNl9oUGJVVTlkdkRsWEExNnNUUDJoRWs0SUNzSVhESDhHOWxFOG12Y01GYjRWQ1RXZ19hbXFtS0NQdjNxVWdUVFFCZUZQZEthWlBFSmNTeWtXMlJSUnpvWFFBUHFCaHZBdFZ4TkhMUTF5NmNabU1FdmdKWTczendERGYxekRtWlA3RmRXRzVJNFFNaUppenJuY1dPUnhZRnFscW92b1pTY2JzZXZxSllFZ3dXM2FFclk3N1dnY0ZpRUZ4dVlqeXB5WHJUUQ?oc=5",
-      "nom": "Haffner Energy",
-      "ticker": "ALHAF.PA",
-      "titre": "Haffner Energy : commercialisera l'hydrogène produit à Marolles via une station HRS - Boursier.com",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOHlNQVIwQTh0cmIySDcyejFyYUxaZEJYdWhXTGlweDlQcjJ2Wno0MW1FTEYwMko1emZjNkgyVmRJMXVzRTJOSk93Ul96ZlFIVERjUWpYMjlvZ3VHUWpaYU1JcWUwSnB0eFg2UGFTb0dmeXJ5bVUwM3hidDlKOGVmdzVpNy1laXloTUlaSklrSHF1RDNxLS1CLVZxN3ZHbUM1Q3BXaEJOZ3hRS0kyN00wT3hkUFNFcDFCbUZUeG9KS1E5Z0V5VEptb2JtY3ZTT25aMkMxRVJn?oc=5",
-      "nom": "Median Technologies",
-      "ticker": "ALMDT.PA",
-      "titre": "Median Technologies s'assure une visibilité financière jusqu'en 2028 - Les Echos",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTWY0UWY1TzdSZGsxMnBSaTE5M01JWGhmV201NkFMVW9XQnZLaERVR0tDOUFCc2dPU3ZoNGZjX1Z1aUJxRjhnd2JhUm9qb1c3dDYtM25jbDY1VDg3QVdxQzdaUWIxYXNpWlZoMERpelJnNWMyQ2ZFVUVWR0NMbC1tR1YzakZUbHc3OWxqLTlJS2F3V2RmUGJvbkNjdkptS2ViWXViOHBwR1VkLTBBVi01TlktUXlpb0pRdnJJNGExdld3WmVDZ3RiMTFsVU54TlRpdDQ2OGx2a2_SAd4BQVVfeXFMTWctRXNTZTBRV2J2ekFwSm1ZMVhINmhUeERGbHVWUVVveHhUZW9OMjdkeXhHb2tTQTAyS3NGZU1WdDJYM29MbVZoRkk5LTZzQlN4a2dZZWJBR0FjTnFubXRTWm5OdEMtWFNHMWZNcWxyVTg3UVQ2NVNiemxDRDAzLU1fWThOaVZtOFlQNS1aTGZWcERkT1JuZXNvdFNQNWdjT053VVdqZ2tUeTBCZWZIMlExS1ZoNVZfWkd1RTRZMkxoVnA2WmdTUWRrQ29vZXJOaEdBR3A5QWdJdGZkR2JB?oc=5",
-      "nom": "Median Technologies",
-      "ticker": "ALMDT.PA",
-      "titre": "Median Technologies : l'augmentation de capital déjà sursouscrite - Boursorama",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTmFSLTE1WEZfNk9lM0pnRzc3MjlDZndzaWVVNXZzMTBEMklNZWVOU3RQVnVralp5andQV1hXUXE0b1JLZW1oUUxnb2Rza0xTRWJCRUZpc2swUVRhcUhONGhGUDBmUFd0Wmd4aUU0ejhlbkNsNWFRcEFPVW9Ca2FXUDVEM21hRzl5NHRWQmlZblN2RUlha25HWFZra3FEZV93cHBpMU5ycy1MNkZiWTBqaXdxT0IzeGM2Z1lMcFlTSXhNeEt2TWlrTFlsRkhaelFUc3ZOWWdn?oc=5",
-      "nom": "Median Technologies",
-      "ticker": "ALMDT.PA",
-      "titre": "Median Technologies : son logiciel Eyonis LCS affiche 93,3 % de sensibilité au Chest 2026 - Idéal Investisseur",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaE1YRlFHeDNOUEg0RTRzN2FidHJhVV9aandScndRQkVoZVRjNFpUa2dnMG9XVl9Kb3pxU05zNGNjRlJZbXE0QVFDdTl1ZmF0UGJ2OUxjTUpkNmpGX2tlSEk0UUJuUE5UNTFwNkxlcTYwdFczbUtzUHNXeGZfZUZxaFoxczc?oc=5",
-      "nom": "Vusion Group",
-      "ticker": "VU.PA",
-      "titre": "Vusion prend 0,21% - Boursier.com",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVUNvNHZMcG5CUXU5SHpoYWJibTdaSnJtREdkUE9ydjRiX2I5YlJ3R0ZrMnVXaFNxdjdZWnlXQmRyeUZPN2tjcnBqR3F4TzVUOUdUTlRSTXRBVEF6MWIyUVEtZThSOFBoZm1ma1RJR3d0ZGVkbUxJOWJJMVNuREhfMlBWMjV6a2lzZkJRaHB4RWNOMjNDdjZuR0pNUVJFd0xVd0JTNno1clJrTUxsVU5Ua0JYRDhNeTdWOUxNTTg0OEUweGtWaFJCOTFubWIzTnFpU0RRVVdrNVpsbW1DTG1aUGdjdFRkb2MyVV9YNENmWkVHVEdUMEJPTmVkcFM0X1paUnI4?oc=5",
-      "nom": "Vusion Group",
-      "ticker": "VU.PA",
-      "titre": "Vusion confirme ses ambitions pour 2026, les revenus bondissent mais les prises de commandes reculent - Les Echos",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3VvR1I1ZU1uZl9nWWcyTlhtNGg5UGlOWlVEeTJHeU1GODJka0dmV3QyTXpIU1RHSm9BM05xUDVSbmY1VERfU2tGYVNvX3E3RnFpZHNDdlpNSWFLVXF3eDljNGN1MDU2dlE4bGxGWXdmXzR2YnJPdnZMRFZSd2pNbTRQVXJiTjZyRlRUTjJoRVRMdnhlZkRwbHF4ZjdwSWdiSHFwVmh3MFNjVF9kTGgtcVJTRktvTjlocW1CWERVQ3ZRUFk0NGppZUVlNkl0WlA1?oc=5",
-      "nom": "Sivers Semiconductors",
-      "ticker": "SIVE.ST",
-      "titre": "Cubist est le nouveau vendeur à découvert déclaré de Sivers Semiconductors - Zonebourse",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRFNxVjJSbWpXeWZoVjJlSzNFSDFTUU5Rci16OE5lUzhYQ282VGIwUGhZYzNxYlFBZGNmdktiaVNFUnJTeUJrdnRkbzd2RzJCWHlmT3RWSXZ0ZVMzMlRTVHc2RWswWDhnbEUwWFFveml6S0R4eHlxOXFMLUVSckpmZnY0OG92b1U1bm1MbkRPd2VBM2MyZVNxMWVyaFFLeHFZS1czb0RBLTdDX3p2OXdzbW1UXzFjMFRVb21iWlJLeGQ5RkI5QmFGNVdVVUxwZ2NES1Y2ejVyelAxRnRraWk0Zm8xRQ?oc=5",
-      "nom": "Sivers Semiconductors",
-      "ticker": "SIVE.ST",
-      "titre": "Sivers Semiconductors (Q3 Review): From Pipeline Build to Conversion - TradingView",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaFZBZnlKMDFLV1U2bTE0UXVOZGYyTmhhbGpHZDVTbEtVUFRCal9QQ1BIS1NQLVRVQnV0cXhBaFg4blo1cTY4bVpJTFFHRzdSalljb05XT25WTDhiVEFNcF93TTF5ZjFaandsMmlHQ1lpRWhNZ1B4Z0hzTDlOcTBreWQ2RE5RdmxHT0s3ZnM4VzlxNGl3dGExWXgwa2hBRk0wSjNGRjFlRVdqcG81ODVydmxuTU51TUdCc0dISF9YSDRBa2ZTMFViTE5LdWRTTFAxbkIydmZvaFJmdm5FOGZyeV9R0gHnAUFVX3lxTE9rbWJseUtiV2szcGVJR05PZlp4YlVxYjZQelF2NWtYdUR6Yk5NRDd0SVVpMExoS0RLZkZmR0JaYWhnVUlWNU5ESXhGcGZjZDFBQWJjMjhjaFF0aDdxUDNFN1VGMTVJaTZ3NzFMTy05aktGTDJKRUQ0OUN3em1yT3VEOW14dVNCRWUwcnJkVjVDeDBKS3VTaUM4dDI1YlpXd2psejgwRUJkQ0R2NnlubnZYLUJTZFBGM25oWFdETExZYmNnRHgyd196ZWEyTmp6X2tJXzkyZkd6ZjhYbWN6cjBValpmQ2gydw?oc=5",
-      "nom": "Sivers Semiconductors",
-      "ticker": "SIVE.ST",
-      "titre": "Sivers Semiconductors s'auto décote et CMC market dépasse les attentes - Boursorama",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeTZ2OUREUmVpSlVockpXeGVPMUF6cS05ZXR6MW5vLVZKcXNwNkxMb2FDU3BHRDlCamZpOC1YZGE0UWFBX3V5XzgtQXI4MldKaDhEVDVhRFhtREtsdUFzbm9UVmlCdHlwMkpUaHJIT1dLRTZWVnhQbGdzb21SeC1YTmZ6bzZfOU4wVGxnR0lSeWJsaXBQS3lzXzItZjVjSUFuVEtwR01rTDJtcGRRd29zQUYwdjdIMjAzTzI5SUozcEVVaVpENy1DVXNFRVJzMHlK?oc=5",
-      "nom": "Sivers Semiconductors",
-      "ticker": "SIVE.ST",
-      "titre": "Sivers Semiconductors : baisse du chiffre d'affaires et creusement des pertes - Zonebourse Suisse",
-      "type": "actu"
-    },
-    {
-      "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOazI0YnJtb01WN3ZhUkFjcGVtYnZKNUJCSnRtUTEwa3JiU3NxcGR2WURtVkNpdGFpQ3I4VjlvZzFNdVhid21TY3hBRzVJMXg3bE5EcjQyWjJWcHVpdzdmV3g1VjB1WUtJOE4tNWJ4Z2x3WTJ3NkoyVlJYOXZ2ZkY1LXBfQ0tjYUxUdmt6enk0c3dWR24wYi1SNnV6eEc5RzcwWk1jRzhMOTVCZ01RMU1CUko1RUpQNVdUQnhiYUN4UHJUbzFpVndxRGtpbUljWjUxU09KWW5fMWt4Nmc?oc=5",
-      "nom": "Sivers Semiconductors",
-      "ticker": "SIVE.ST",
-      "titre": "Sivers Semiconductors AB (SIVE) Sets EGM To Replace Auditor And Launch 2% Option Plan - TradingView",
-      "type": "actu"
-    }
-  ],
+  "orange_queue": [],
   "orange_slots_sent": {
     "2026-12-06": [
       "18"
     ],
     "2026-12-08": [
+      "18"
+    ],
+    "2026-12-09": [
       "18"
     ]
   },
@@ -150,8 +19,8 @@
       "variation": 26.71533023131614
     },
     "ALHAF.PA": {
-      "ts": 1796370366.3433232,
-      "variation": -7.988982106209723
+      "ts": 1796844127.3266895,
+      "variation": -6.2215448818919015
     },
     "ALKAL.PA": {
       "ts": 1795697341.58721,
@@ -174,8 +43,8 @@
       "variation": -3.1432011931114174
     },
     "SIVE.ST": {
-      "ts": 1796203534.887608,
-      "variation": -6.616542692592555
+      "ts": 1796844127.3266923,
+      "variation": 6.381259113540471
     },
     "VU.PA": {
       "ts": 1796079252.0906692,
