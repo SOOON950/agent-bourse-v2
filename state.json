@@ -1,11 +1,114 @@
 {
   "initialized": true,
-  "last_digest_date": "2026-12-08",
-  "orange_queue": [],
+  "last_digest_date": "2026-12-10",
+  "orange_queue": [
+    {
+      "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLTloX1VVVUJXNm5CczhmdkRFeXgwdVBKLVk0YmtXa2JDZGF3WjRjNXR5LXVjS1JUWTF0RTdweEQ5RkZwY0NPR0ZXUU1HN284MlBFQjl4azNRbFJPUHZWT3h6djR6T21ELTVSY2hRaEJ4bTA1aUVwMnllMlJJRGJxZzU5R3dGZGhzMWsxcE9JNW0wT0ZxWTEwdjc5SGlCX0VibHBySzVjNGFNWXUwTU1JSThHekh4RTg?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "L'action 2CRSI repasse sous les 19,54 € et perd 8,6 % en une semaine - Idéal Investisseur",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQMDNGaUF4NmxvQl9vTjlDRmdRT3ZXWXhfUjhpbHh4Z2pBY0VGUmJ5ZmxqbnhseC16amhKZE5uRGJnOFJHbjQtLWdzNXNTbXNxSTdLV3VtNS1ldndMdnJNcHF0elNpM0w0d05uRGl1bWMwcmU0aHowNHFxZl9ZSmpfckZwWG9zOUUwdUI2YkVuUGhaejdIYU5IbWNRZ1d5c3NFUjVPRWZ5bW42TkRXdlBoVUJJWFhxVmpYSk9jQmFsQ2w5TmZlZWJtRWRBckdmRC1ycU1yWm1xZVpPQmhsVzVUbkQ1U0xYWlBnTDYyWWpwc0FueHlOR1BFbVhHWXhmcnoyRVRHWUZsU3pWLW1qQUc3WnJIN0RXWmNpckZBRmxRcGVtcHl4b09FSVlrZXI3cXJpOXFCVy1DTWpyUUVpTlZlMXJEX1U2VEZUUm5qSG12VzhSeDFTSmtVdFFMWUVyUlR5NjJV?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "2crsi : Son action a pris plus de 3.000% en trois ans avec l'IA...Qui est 2CRSi, ce fabricant strasbourgeois de serveurs haute performance et économes en énergie pour les data centers? - BFM Bourse",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Iai05empDS0VnRDFOdUxRQk5lcU5UVHBqbmZ0ZmZiaEJZUGVhOWNjT01XYkp4MUdQNlhxekdkRTQ5WERyTkhNbUN0cnVtUTk5R0Zsb05pZG13WG9vMXdN?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "Action 2CRSi : faut-il encore investir après son envolée en Bourse ? - Cafédelabourse",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYXhmSWlyQUhmM1gwTzV3dUExc3lGTE1ZbmgtQXI3czNQY2VhdER5Ylh6eVNCY19nQ0dlV1MzNC1YcFlVMTJzMkptdHF3Q2ZDMUtUWmtxSGVrbXNzTW5QSDVvNkJvSHBqemlEcHQ5NTJjeVJKbU5sMmJBTTE2SGE1TVh1eEFKWVdUSXdha2RSdWkteGxWbkxVS3VtRzcyczNtR2VLMVhnSWc5RzVaX3EyMzhKem5JMzNYZXRjanVDWTJXQlE?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "L'action 2CRSI revient sur ses 20,14 € du 3 décembre après un aller-retour - Idéal Investisseur",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNanloenFoQlNSZGxZMUxDcGswaWFNMF9rNTFreVlKRlo5RjdYdENZTnlmLVFMVzhOWktnVzgxRGxia0NrNUY1Y2MzU2ljSk5JXzVYNVpHTHlXUWlGVk90OEUtUko0NEpoajRndTJ1SjhWZWRjX0VXWWlJZzBqNUFSWERxM3pHVmFicmppa2hoQW0zOV9UMlNRNFF1b1FxTXh0VnpQTUJjN1pWUQ?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "L'action 2CRSI cède 2,5 % mais garde +13 % sur une semaine - Idéal Investisseur",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUlFEQTZ3XzFOcjEtRnpYc0NCQjVXYmduR2xWUmFaUjJ6M2NhVzNfM19xMXBzQ0RwbTgwaWRzTWtpQW9JdTdMN3N3SDVocG5aSUg5clFacTNCSFNuV3UzQVNlVGZWdkhMYVlYVUtsVHZhS3Z1X2YxUjY1cWpZdGxHZS1OMHdQNGFjMTFZVkxFdVhSbWhtM2tQdXRYMzFiNWE3ZkNXY2hCc3VoYkFJZE42NUttUDBabVNkZ1prRHZocUk2RVNHaWlPeW1jQU1DVDRZbEFj?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "L'action 2CRSI progresse de 6% grâce à un chiffre d'affaires multiplié par 10 en six mois - Idéal Investisseur",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3M0WEFkZXNUSUtyQkl5VmtBMmZjcWdaaGJ4WG1ZdVJxTFZPOUlYOFJhd0VNMXN5cFo0US1tVm5qS2dHSDA2NzFEdGFTQ1dUM1lhOFJnWi10WjkxMWpmTzNMUG8xdTM5R3g5YmQ2VXNWQ1B5S2FiWUFtclpHR3ZNLVlXVW5OcllDNmJQdFhUakl5UUNnN01GRV9KX2dFenFYR2sxWkNDTlZxck1zZXlWZHNLZlhCbGM?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "L'action 2CRSI reprend 40 % en une semaine mais marque une pause - Idéal Investisseur",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMC13TER3WTU4dEhyWkpMNl9oUGJVVTlkdkRsWEExNnNUUDJoRWs0SUNzSVhESDhHOWxFOG12Y01GYjRWQ1RXZ19hbXFtS0NQdjNxVWdUVFFCZUZQZEthWlBFSmNTeWtXMlJSUnpvWFFBUHFCaHZBdFZ4TkhMUTF5NmNabU1FdmdKWTczendERGYxekRtWlA3RmRXRzVJNFFNaUppenJuY1dPUnhZRnFscW92b1pTY2JzZXZxSllFZ3dXM2FFclk3N1dnY0ZpRUZ4dVlqeXB5WHJUUQ?oc=5",
+      "nom": "Haffner Energy",
+      "ticker": "ALHAF.PA",
+      "titre": "Haffner Energy : commercialisera l'hydrogène produit à Marolles via une station HRS - Boursier.com",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZkRVVUlZVm42ZFJ6Y3FsTXlFNzZsbDdyeGxKeUF4VjQ5TWJMUk4wSVJ2bTgwOWJQMi1IX1FGYnJOVUwta296WWdlSW9fNWNLUE13RmJsM1IwZldEN2Y4UldWN0FEYlBBUjFmQXpRTFVsdmJKbjZRakFBQUR3N3JmSXo4VHlyRHdBc0hIb3Jn?oc=5",
+      "nom": "Vusion Group",
+      "ticker": "VU.PA",
+      "titre": "Vusion clôture en baisse - Boursier.com",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVUNvNHZMcG5CUXU5SHpoYWJibTdaSnJtREdkUE9ydjRiX2I5YlJ3R0ZrMnVXaFNxdjdZWnlXQmRyeUZPN2tjcnBqR3F4TzVUOUdUTlRSTXRBVEF6MWIyUVEtZThSOFBoZm1ma1RJR3d0ZGVkbUxJOWJJMVNuREhfMlBWMjV6a2lzZkJRaHB4RWNOMjNDdjZuR0pNUVJFd0xVd0JTNno1clJrTUxsVU5Ua0JYRDhNeTdWOUxNTTg0OEUweGtWaFJCOTFubWIzTnFpU0RRVVdrNVpsbW1DTG1aUGdjdFRkb2MyVV9YNENmWkVHVEdUMEJPTmVkcFM0X1paUnI4?oc=5",
+      "nom": "Vusion Group",
+      "ticker": "VU.PA",
+      "titre": "Vusion confirme ses ambitions pour 2026, les revenus bondissent mais les prises de commandes reculent - Les Echos",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeTZ2OUREUmVpSlVockpXeGVPMUF6cS05ZXR6MW5vLVZKcXNwNkxMb2FDU3BHRDlCamZpOC1YZGE0UWFBX3V5XzgtQXI4MldKaDhEVDVhRFhtREtsdUFzbm9UVmlCdHlwMkpUaHJIT1dLRTZWVnhQbGdzb21SeC1YTmZ6bzZfOU4wVGxnR0lSeWJsaXBQS3lzXzItZjVjSUFuVEtwR01rTDJtcGRRd29zQUYwdjdIMjAzTzI5SUozcEVVaVpENy1DVXNFRVJzMHlK?oc=5",
+      "nom": "Sivers Semiconductors",
+      "ticker": "SIVE.ST",
+      "titre": "Sivers Semiconductors : baisse du chiffre d'affaires et creusement des pertes - Zonebourse Suisse",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaFZBZnlKMDFLV1U2bTE0UXVOZGYyTmhhbGpHZDVTbEtVUFRCal9QQ1BIS1NQLVRVQnV0cXhBaFg4blo1cTY4bVpJTFFHRzdSalljb05XT25WTDhiVEFNcF93TTF5ZjFaandsMmlHQ1lpRWhNZ1B4Z0hzTDlOcTBreWQ2RE5RdmxHT0s3ZnM4VzlxNGl3dGExWXgwa2hBRk0wSjNGRjFlRVdqcG81ODVydmxuTU51TUdCc0dISF9YSDRBa2ZTMFViTE5LdWRTTFAxbkIydmZvaFJmdm5FOGZyeV9R0gHnAUFVX3lxTE9rbWJseUtiV2szcGVJR05PZlp4YlVxYjZQelF2NWtYdUR6Yk5NRDd0SVVpMExoS0RLZkZmR0JaYWhnVUlWNU5ESXhGcGZjZDFBQWJjMjhjaFF0aDdxUDNFN1VGMTVJaTZ3NzFMTy05aktGTDJKRUQ0OUN3em1yT3VEOW14dVNCRWUwcnJkVjVDeDBKS3VTaUM4dDI1YlpXd2psejgwRUJkQ0R2NnlubnZYLUJTZFBGM25oWFdETExZYmNnRHgyd196ZWEyTmp6X2tJXzkyZkd6ZjhYbWN6cjBValpmQ2gydw?oc=5",
+      "nom": "Sivers Semiconductors",
+      "ticker": "SIVE.ST",
+      "titre": "Sivers Semiconductors s'auto décote et CMC market dépasse les attentes - Boursorama",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xLWZCdVh6bnFlSURIcVV6dUlkQ09RMl91YmRvTXVpY0o2amxKRlBJZlFUbk8wQzIzZTNoRjhqeXZBTUF6X014bVJ1V2syMFRaVVhxV0IxaHhwekw3TmJHVjZjQ08?oc=5",
+      "nom": "Sivers Semiconductors",
+      "ticker": "SIVE.ST",
+      "titre": "Graphique des rendements saisonniers Sivers Semiconductors AB (2DG.DU) - Yahoo Finance France",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOazI0YnJtb01WN3ZhUkFjcGVtYnZKNUJCSnRtUTEwa3JiU3NxcGR2WURtVkNpdGFpQ3I4VjlvZzFNdVhid21TY3hBRzVJMXg3bE5EcjQyWjJWcHVpdzdmV3g1VjB1WUtJOE4tNWJ4Z2x3WTJ3NkoyVlJYOXZ2ZkY1LXBfQ0tjYUxUdmt6enk0c3dWR24wYi1SNnV6eEc5RzcwWk1jRzhMOTVCZ01RMU1CUko1RUpQNVdUQnhiYUN4UHJUbzFpVndxRGtpbUljWjUxU09KWW5fMWt4Nmc?oc=5",
+      "nom": "Sivers Semiconductors",
+      "ticker": "SIVE.ST",
+      "titre": "Sivers Semiconductors AB (SIVE) Sets EGM To Replace Auditor And Launch 2% Option Plan - TradingView",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3VvR1I1ZU1uZl9nWWcyTlhtNGg5UGlOWlVEeTJHeU1GODJka0dmV3QyTXpIU1RHSm9BM05xUDVSbmY1VERfU2tGYVNvX3E3RnFpZHNDdlpNSWFLVXF3eDljNGN1MDU2dlE4bGxGWXdmXzR2YnJPdnZMRFZSd2pNbTRQVXJiTjZyRlRUTjJoRVRMdnhlZkRwbHF4ZjdwSWdiSHFwVmh3MFNjVF9kTGgtcVJTRktvTjlocW1CWERVQ3ZRUFk0NGppZUVlNkl0WlA1?oc=5",
+      "nom": "Sivers Semiconductors",
+      "ticker": "SIVE.ST",
+      "titre": "Cubist est le nouveau vendeur à découvert déclaré de Sivers Semiconductors - Zonebourse",
+      "type": "actu"
+    }
+  ],
   "orange_slots_sent": {
-    "2026-12-06": [
-      "18"
-    ],
     "2026-12-08": [
       "18"
     ],
@@ -19,8 +122,8 @@
       "variation": 26.71533023131614
     },
     "ALHAF.PA": {
-      "ts": 1796844127.3266895,
-      "variation": -6.2215448818919015
+      "ts": 1796891258.4094582,
+      "variation": -7.435505465945082
     },
     "ALKAL.PA": {
       "ts": 1795697341.58721,
@@ -43,8 +146,8 @@
       "variation": -3.1432011931114174
     },
     "SIVE.ST": {
-      "ts": 1796844127.3266923,
-      "variation": 6.381259113540471
+      "ts": 1796891258.409461,
+      "variation": 6.542810000576976
     },
     "VU.PA": {
       "ts": 1796079252.0906692,
@@ -386,11 +489,11 @@
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVzFIMll4T1FYNzhoZTNkSXl2ZWY0S1NlNW1JTFpnbWpBOTg5MDJLSUJ3bXktV25oWnFCT05QRWtUVzY2SmNXOUNTd0RkM0Q2TFNydmtiSmF6akZZeS1WekNHNnNzOWhpczA1cVZvVFZqN1QwOWpRMmgya1hveDVTRzNrX0RJTENRMHoyMGF2MkVpTFdQVWhQOF9lU3lRbGJKbVhGN2RRSW1oZUhmT3lBSlhuMzByQ2lSM0tHeFVobnpXRVFQOHNsNEc0MkVtWHc?oc=5"
     ],
     "VU.PA": [
-      "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZXFGSTVwVmFaVG5GRWFKdGREVmp3MklXMjVkTGZYSEktUmlPTmpLZk1Ka3RUbm9EcnRZVUhxRzg3QnB6TUd4TVdyclU4UGZEOEhsVUVIaW1OWlN1SXJ5bkpXYWhManNKMzFUakY2aWdXVnJ6NlhmaDItcWxpcXhuaGNXa3FZRmFiN0JJbUN0RE82YXZ1alZYUHA3ZU1MdFgtYjFtVkluMGZVTEtkcEM1VnRQN2tGVG1yYUFnamlVZjNhdXpnd3ZWbHRBV0NzdTI0TDBhWDI2N21ldlR3SlBVbjczOG1PVmI1TmtyTzk1TEpWclJ5bnVaWk1hdEFzdmE2V29Tbw?oc=5",
       "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTm5hM2JESFJ4Q1diMnIycEQ1X1B1c0dib3V2VUZ0Vzd6NWVTcTBFaEdOUFNLYnNQU2N6RnM3X08yMHNURlpQcXR5cHF2SjZXSzBuMFFYcndaX2kyenBwekxpMTVZTnZUZEF4WndtUWZtZ091azdGUE9SblpRUXlNcW1aaVRyZFM3UHc?oc=5",
       "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWTloak4yLXpFNldZUW83czZXQ0Jqem5WU3ZwRlUwV1o1MmJZMk9Lak1TZEJzQnFaMnVudGNKSEJSSzdQUms0czBINnBRaF84WDc5eVdzd0QxZ0xXY3ppWXpEU0Q0RExxYmJ1N3A5MW9NdTNTbTI1REpyWXhRVThGR3B0UTFMWEQyYWc?oc=5",
       "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTS1yMU82ZmJzUVpWTzBEWFVaTnVJdVZCbG5iYk4wWm5mdGlnTVlrbkswQjNRTmVvdzhQR1lvZUVyUURJRE9leTBPQTRGckNQRmhncjFXUmdzUkNFZ0RVRThHTnU0S2lnNVkwT3c1T09JMjdtTmFGWkFuSll2OWxrOGRUbUVjX0d3YWlj?oc=5",
       "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbDlSMDJXTVdodkVlajlBQnplSS1JWlBfZkZrZ01RclpMdXFMZFFwVjdwUFRjYTh5YjFrQnNGMUcwVi1BVUI1b0tZRzlMWFJBUEFaaHppc2doR3B1MldTaWJqYTNWVGhUOThXZVBOVVk5dFZRY2E4dTFsMDk1N0ZqX1FfcjA1ZkFIWnVOQ1RR?oc=5",
+      "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZkRVVUlZVm42ZFJ6Y3FsTXlFNzZsbDdyeGxKeUF4VjQ5TWJMUk4wSVJ2bTgwOWJQMi1IX1FGYnJOVUwta296WWdlSW9fNWNLUE13RmJsM1IwZldEN2Y4UldWN0FEYlBBUjFmQXpRTFVsdmJKbjZRakFBQUR3N3JmSXo4VHlyRHdBc0hIb3Jn?oc=5",
       "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT29zaXk0Ujg3eFdDRjFaVFJWbmxQZENKYzFGVFdzUUY5MmhqWGlHekJRZjhkUmV4bFBXdzBWRm5QME80REJNdlZJZ3Q3RHJmcjFWRVlycUpURUc4Rkt0WksyUHZlTHJGSEpMRzZENkM1dlJGbEtoVWp5UnktekV6Q3hFbHBxTERpdGt1aEVn?oc=5",
       "https://news.google.com/rss/articles/CBMijwFBVV95cUxNajhCMUtVRUxLQlFVYVJKOFRjUmYwVHgxdjVZRDV5OWRsMjdZVkhBaGs0Y2puN3l0N2lrQ1ZscXFBODA1b2R3Y1VWbk5LSEx2WG1GU0k4VWZDem9XSlV2cFhjb0paVENabUF2NFVWS0FIYTMxTHdPS1l0U1hnbW81bFNjRHh3UDU2RFJoX2drTQ?oc=5",
       "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZUx4eFprbXFxSnF6ZnRaRE1XaGxvQVU0U0lJbEcxZXFqeWM0XzVqckFaeWpQMW53a3liYnpEVDBHNTNKSHJCSDhLcGJuQW95bktxay0xMEJXSXdmLU1CR1A3S0JMQVgzMG5JSmhwak0xdUlWOHdPUExpY0hlcTBNSXZjV3hoS1V0YmNRaDNWYUXSAZYBQVVfeXFMT2ZfVHo3VHY3YUsxZlVCclN2Y3NlUk1VY2UzZExZLUtjcEtqd0FfNV9rQS1oT3oxTFptdjlCUEhyeEZuWFNGTDJTaWZiOFZBNXQzdTkwX3ZabXJkWE55REctSEVvMGZiR3RibkhUZUpna3VzNUltQkxjQzZSVV9BVkxqUVBDb21ma2Z2bG1DWVZNU1dnQ0dB?oc=5",
