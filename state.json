@@ -1,11 +1,129 @@
 {
   "initialized": true,
-  "last_digest_date": "2026-12-10",
-  "orange_queue": [],
+  "last_digest_date": "2026-12-12",
+  "orange_queue": [
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUXRYRGZidVpYS3pjMjFxOFViUVdFVnpac2pSOWZVQVdRSUdfWU1od3pnWUZvWDNJSWRUWDBibWkySkI4TzZCM2d1elhwZWdISFR3RnlPMUF6ZE5MT1JuZVJ2bzhqa2VackswX0J0M2JJLWx1dnIwTENwMGVRdXFyU3ZtWDhxd3U5bXVfa1BYemd5R2ZaNkJhTzhMNExYZ2pUZzlpWUpwUzFRUFVXQ2tEdmI1ZXoxVXhjM2FhYkluMXYxYnh0TVA4YjdPUW1VZmVOSXdvNzRDNkNneHJlVnJXTg?oc=5",
+      "nom": "Kalray",
+      "ticker": "ALKAL.PA",
+      "titre": "Kalray organise une visioconférence ouverte à tous les investisseurs le 14 janvier 2027 - Zonebourse Suisse",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONXNhRTY5WnJkb0RoV05aTWdNVXhRM2ZWc2ZXbmhja3dacTZ6LU9sT3ZldjgtTjZuNlo2Y3Fia1oyYm1kdFpSbzR2ck5PaE5vbEc2cnIwWjFlbGVGLVdXNWRFY0w2QWpDMWY1ZmlnS1FidE9HdnhmN2VnRWtRM1BmcXpvazE1dW1SZTVpQmE1c25nRkk4S1diMzhVVVVJUnN0RU1nZ0puTU8tRFdUYjdsU1ZLLVZtOS1GQ2FlMHBXMVptQTJxcHhvR1NGdjllLVdpMVE?oc=5",
+      "nom": "Kalray",
+      "ticker": "ALKAL.PA",
+      "titre": "Kalray s’effondre de 12%, au plus bas depuis avril : 9 alternatives à haut potentiel - Investing.com France",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdUxucEtSQTFXdU5KOVJxX1VRdE5CWUdpWnpVWlI0UTVyc1VZM2pBdEs5N0FlbE9MT1lxZ19LY3RibWlFR3dvT2RILUdRbWNCRVVvNV93b1NFYTY4Y3hRQjBONl9WVkRvSHlHVXpoRE9XRF9lSndabmdZamZFdlJ5dlFpT0ppZHJrM3dNMUJudlR0WTc3QnBEajhudDgxOGVycXFPM0FEaGZ6c1FsczF5aVZYREJ0YUZBeVhYODZPcw?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "L'action 2CRSI cède 2,5 % dans le repli général, mais garde +65 % sur un an - Idéal Investisseur",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcDBmY08wWjJuamhJNHAxOHNDV0x2YWJPal9QRUswUU54QzhTZkNWaTBaa3Fldlc2WFZ1TVV3ZHNJS09TYlpQVTdQbVJlU3UtQnl2Y1B3UTg1Y21aZlJTekJvc04xVXpHNEl3SzNJZzVzdXhMa0lrTFlnNUV5TlZfbzAyendKSTJGSmc?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "Action 2CRSi (AL2SI) : analyse et cours au 11 déc. 2026 - Admirals",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLTloX1VVVUJXNm5CczhmdkRFeXgwdVBKLVk0YmtXa2JDZGF3WjRjNXR5LXVjS1JUWTF0RTdweEQ5RkZwY0NPR0ZXUU1HN284MlBFQjl4azNRbFJPUHZWT3h6djR6T21ELTVSY2hRaEJ4bTA1aUVwMnllMlJJRGJxZzU5R3dGZGhzMWsxcE9JNW0wT0ZxWTEwdjc5SGlCX0VibHBySzVjNGFNWXUwTU1JSThHekh4RTg?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "L'action 2CRSI repasse sous les 19,54 € et perd 8,6 % en une semaine - Idéal Investisseur",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Iai05empDS0VnRDFOdUxRQk5lcU5UVHBqbmZ0ZmZiaEJZUGVhOWNjT01XYkp4MUdQNlhxekdkRTQ5WERyTkhNbUN0cnVtUTk5R0Zsb05pZG13WG9vMXdN?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "Action 2CRSi : faut-il encore investir après son envolée en Bourse ? - Cafédelabourse",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQMDNGaUF4NmxvQl9vTjlDRmdRT3ZXWXhfUjhpbHh4Z2pBY0VGUmJ5ZmxqbnhseC16amhKZE5uRGJnOFJHbjQtLWdzNXNTbXNxSTdLV3VtNS1ldndMdnJNcHF0elNpM0w0d05uRGl1bWMwcmU0aHowNHFxZl9ZSmpfckZwWG9zOUUwdUI2YkVuUGhaejdIYU5IbWNRZ1d5c3NFUjVPRWZ5bW42TkRXdlBoVUJJWFhxVmpYSk9jQmFsQ2w5TmZlZWJtRWRBckdmRC1ycU1yWm1xZVpPQmhsVzVUbkQ1U0xYWlBnTDYyWWpwc0FueHlOR1BFbVhHWXhmcnoyRVRHWUZsU3pWLW1qQUc3WnJIN0RXWmNpckZBRmxRcGVtcHl4b09FSVlrZXI3cXJpOXFCVy1DTWpyUUVpTlZlMXJEX1U2VEZUUm5qSG12VzhSeDFTSmtVdFFMWUVyUlR5NjJV?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "2crsi : Son action a pris plus de 3.000% en trois ans avec l'IA...Qui est 2CRSi, ce fabricant strasbourgeois de serveurs haute performance et économes en énergie pour les data centers? - BFM Bourse",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMC13TER3WTU4dEhyWkpMNl9oUGJVVTlkdkRsWEExNnNUUDJoRWs0SUNzSVhESDhHOWxFOG12Y01GYjRWQ1RXZ19hbXFtS0NQdjNxVWdUVFFCZUZQZEthWlBFSmNTeWtXMlJSUnpvWFFBUHFCaHZBdFZ4TkhMUTF5NmNabU1FdmdKWTczendERGYxekRtWlA3RmRXRzVJNFFNaUppenJuY1dPUnhZRnFscW92b1pTY2JzZXZxSllFZ3dXM2FFclk3N1dnY0ZpRUZ4dVlqeXB5WHJUUQ?oc=5",
+      "nom": "Haffner Energy",
+      "ticker": "ALHAF.PA",
+      "titre": "Haffner Energy : commercialisera l'hydrogène produit à Marolles via une station HRS - Boursier.com",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOHlNQVIwQTh0cmIySDcyejFyYUxaZEJYdWhXTGlweDlQcjJ2Wno0MW1FTEYwMko1emZjNkgyVmRJMXVzRTJOSk93Ul96ZlFIVERjUWpYMjlvZ3VHUWpaYU1JcWUwSnB0eFg2UGFTb0dmeXJ5bVUwM3hidDlKOGVmdzVpNy1laXloTUlaSklrSHF1RDNxLS1CLVZxN3ZHbUM1Q3BXaEJOZ3hRS0kyN00wT3hkUFNFcDFCbUZUeG9KS1E5Z0V5VEptb2JtY3ZTT25aMkMxRVJn?oc=5",
+      "nom": "Median Technologies",
+      "ticker": "ALMDT.PA",
+      "titre": "Median Technologies s'assure une visibilité financière jusqu'en 2028 - Les Echos",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTWY0UWY1TzdSZGsxMnBSaTE5M01JWGhmV201NkFMVW9XQnZLaERVR0tDOUFCc2dPU3ZoNGZjX1Z1aUJxRjhnd2JhUm9qb1c3dDYtM25jbDY1VDg3QVdxQzdaUWIxYXNpWlZoMERpelJnNWMyQ2ZFVUVWR0NMbC1tR1YzakZUbHc3OWxqLTlJS2F3V2RmUGJvbkNjdkptS2ViWXViOHBwR1VkLTBBVi01TlktUXlpb0pRdnJJNGExdld3WmVDZ3RiMTFsVU54TlRpdDQ2OGx2a2_SAd4BQVVfeXFMTWctRXNTZTBRV2J2ekFwSm1ZMVhINmhUeERGbHVWUVVveHhUZW9OMjdkeXhHb2tTQTAyS3NGZU1WdDJYM29MbVZoRkk5LTZzQlN4a2dZZWJBR0FjTnFubXRTWm5OdEMtWFNHMWZNcWxyVTg3UVQ2NVNiemxDRDAzLU1fWThOaVZtOFlQNS1aTGZWcERkT1JuZXNvdFNQNWdjT053VVdqZ2tUeTBCZWZIMlExS1ZoNVZfWkd1RTRZMkxoVnA2WmdTUWRrQ29vZXJOaEdBR3A5QWdJdGZkR2JB?oc=5",
+      "nom": "Median Technologies",
+      "ticker": "ALMDT.PA",
+      "titre": "Median Technologies : l'augmentation de capital déjà sursouscrite - Boursorama",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQVUNvNHZMcG5CUXU5SHpoYWJibTdaSnJtREdkUE9ydjRiX2I5YlJ3R0ZrMnVXaFNxdjdZWnlXQmRyeUZPN2tjcnBqR3F4TzVUOUdUTlRSTXRBVEF6MWIyUVEtZThSOFBoZm1ma1RJR3d0ZGVkbUxJOWJJMVNuREhfMlBWMjV6a2lzZkJRaHB4RWNOMjNDdjZuR0pNUVJFd0xVd0JTNno1clJrTUxsVU5Ua0JYRDhNeTdWOUxNTTg0OEUweGtWaFJCOTFubWIzTnFpU0RRVVdrNVpsbW1DTG1aUGdjdFRkb2MyVV9YNENmWkVHVEdUMEJPTmVkcFM0X1paUnI4?oc=5",
+      "nom": "Vusion Group",
+      "ticker": "VU.PA",
+      "titre": "Vusion confirme ses ambitions pour 2026, les revenus bondissent mais les prises de commandes reculent - Les Echos",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQ2RrWGtuclV5UF9nMDFiSGw5dXBmSGNtOTNEdzdUREp6ckNJa3FSTHdlWXBCTTZqa2luTUt5RGEzRzcxbDhTM2t6Qll2S1BEaGs4NkxXYTFhRGhjOFEybDV4Z1dfOFJpeVk2Y1RNSGdBT2hORkZlSi1PMXZxQXlLaFdyU0JtOGtHdktnTGcxbmJOOWJjZDM3NDdyay1xeERYdUxhcGdfcEM0aWxYazh0NUJHbk1RRjh2SzJMTWNvTkRzdDJ3SldqZGpoNzhxN2xMdEkySnZweXFvSjVBbDdtUTNZdGFQbHIyYVd0aFJ6YTVHUQ?oc=5",
+      "nom": "Vusion Group",
+      "ticker": "VU.PA",
+      "titre": "Les solutions de Vusion équipent désormais plus de 700 magasins Decathlon dans le monde - Investir Les Echos",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaFZBZnlKMDFLV1U2bTE0UXVOZGYyTmhhbGpHZDVTbEtVUFRCal9QQ1BIS1NQLVRVQnV0cXhBaFg4blo1cTY4bVpJTFFHRzdSalljb05XT25WTDhiVEFNcF93TTF5ZjFaandsMmlHQ1lpRWhNZ1B4Z0hzTDlOcTBreWQ2RE5RdmxHT0s3ZnM4VzlxNGl3dGExWXgwa2hBRk0wSjNGRjFlRVdqcG81ODVydmxuTU51TUdCc0dISF9YSDRBa2ZTMFViTE5LdWRTTFAxbkIydmZvaFJmdm5FOGZyeV9R0gHnAUFVX3lxTE9rbWJseUtiV2szcGVJR05PZlp4YlVxYjZQelF2NWtYdUR6Yk5NRDd0SVVpMExoS0RLZkZmR0JaYWhnVUlWNU5ESXhGcGZjZDFBQWJjMjhjaFF0aDdxUDNFN1VGMTVJaTZ3NzFMTy05aktGTDJKRUQ0OUN3em1yT3VEOW14dVNCRWUwcnJkVjVDeDBKS3VTaUM4dDI1YlpXd2psejgwRUJkQ0R2NnlubnZYLUJTZFBGM25oWFdETExZYmNnRHgyd196ZWEyTmp6X2tJXzkyZkd6ZjhYbWN6cjBValpmQ2gydw?oc=5",
+      "nom": "Sivers Semiconductors",
+      "ticker": "SIVE.ST",
+      "titre": "Sivers Semiconductors s'auto décote et CMC market dépasse les attentes - Boursorama",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOeTZ2OUREUmVpSlVockpXeGVPMUF6cS05ZXR6MW5vLVZKcXNwNkxMb2FDU3BHRDlCamZpOC1YZGE0UWFBX3V5XzgtQXI4MldKaDhEVDVhRFhtREtsdUFzbm9UVmlCdHlwMkpUaHJIT1dLRTZWVnhQbGdzb21SeC1YTmZ6bzZfOU4wVGxnR0lSeWJsaXBQS3lzXzItZjVjSUFuVEtwR01rTDJtcGRRd29zQUYwdjdIMjAzTzI5SUozcEVVaVpENy1DVXNFRVJzMHlK?oc=5",
+      "nom": "Sivers Semiconductors",
+      "ticker": "SIVE.ST",
+      "titre": "Sivers Semiconductors : baisse du chiffre d'affaires et creusement des pertes - Zonebourse Suisse",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xLWZCdVh6bnFlSURIcVV6dUlkQ09RMl91YmRvTXVpY0o2amxKRlBJZlFUbk8wQzIzZTNoRjhqeXZBTUF6X014bVJ1V2syMFRaVVhxV0IxaHhwekw3TmJHVjZjQ08?oc=5",
+      "nom": "Sivers Semiconductors",
+      "ticker": "SIVE.ST",
+      "titre": "Graphique des rendements saisonniers Sivers Semiconductors AB (2DG.DU) - Yahoo Finance France",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOazI0YnJtb01WN3ZhUkFjcGVtYnZKNUJCSnRtUTEwa3JiU3NxcGR2WURtVkNpdGFpQ3I4VjlvZzFNdVhid21TY3hBRzVJMXg3bE5EcjQyWjJWcHVpdzdmV3g1VjB1WUtJOE4tNWJ4Z2x3WTJ3NkoyVlJYOXZ2ZkY1LXBfQ0tjYUxUdmt6enk0c3dWR24wYi1SNnV6eEc5RzcwWk1jRzhMOTVCZ01RMU1CUko1RUpQNVdUQnhiYUN4UHJUbzFpVndxRGtpbUljWjUxU09KWW5fMWt4Nmc?oc=5",
+      "nom": "Sivers Semiconductors",
+      "ticker": "SIVE.ST",
+      "titre": "Sivers Semiconductors AB (SIVE) Sets EGM To Replace Auditor And Launch 2% Option Plan - TradingView",
+      "type": "actu"
+    },
+    {
+      "label": "fortement baissier",
+      "message": "🟢 Golden cross : la MM50 repasse au-dessus de la MM200 (signal de fond haussier).",
+      "nom": "LQQ (Nasdaq-100 x2)",
+      "score": -6,
+      "ticker": "LQQ.PA",
+      "type": "technique"
+    }
+  ],
   "orange_slots_sent": {
-    "2026-12-08": [
-      "18"
-    ],
     "2026-12-09": [
       "18"
     ],
@@ -23,8 +141,8 @@
       "variation": -7.435505465945082
     },
     "ALKAL.PA": {
-      "ts": 1797011759.9735968,
-      "variation": 19.27082859393642
+      "ts": 1797067256.153005,
+      "variation": 19.27082660711501
     },
     "ALMDT.PA": {
       "ts": 1794538016.2393615,
@@ -157,12 +275,12 @@
       "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSTNWbG4zWnpodFlISjdjRXFZWlJ2VjJVckUyMi00R2ltVDZvSzFLYmREVjgxaHBIeWNiR01sOXozamhjb3NDaU83Zmp1ZGZBa0RscFlIbHZ4eFBfUzJzcVgzZ3A3al9WNWd2SVI1T2FubGJGZGFndjFNVDdJbEJXd0dVQXNXZUlBSWpveE9ST0dmNlEzRXhhdkdLQ3h4TzB2aXdGYkJkNXc0VDdpZThHY210N2ZyZy1FdFU1cU9aaUJmazVicEwwZWxNR3VyM00?oc=5"
     ],
     "ALKAL.PA": [
-      "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOclJEWVY5cUJ6anZrWDNiTHRQejZPUlFXYjQ5Uk5RZXgwLXRWcmlRQ1hTcWJnaG8zNjNTWE9GdUZtWG9WS3p5TGhudk9XdTlQZ2cwc203am9HSGsweDZyQkRzN2Z1eFkycFhxdGtZbDJXNG5uVXRWWnJrTEJHdmh3UFZicnYzU0ptR3hnZGRaSU9IR3g4Z2wtcUtJRUU3SW1Eak5Mend4ZXBmZXFOUTV6ajNsXy1KZl96X3FmRGM3SHFrVEVSa1YxRGZYMGlYNjVRQ0tn?oc=5",
       "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMkZiVzBCV1EzejZRTkNyekQ1SzMxQVk0LXlvMS1EZFotS3BGMnNkUDNhb2RXcGxQc01Oa0JhOUh3S2VJc2xUWWFSMXpMb0QxZDhEM2ZNZHdQM1dKeVVMbWx6dWhsMGRUczZ4OWdiV0RIaUEwS3pncG90WVBmZ1hOVXdNbEQyV3hMLTM1Z3RsSWFuYnVNNWNXdDRNS2pJSmFxUFpVbUZvdlJkRTU0LWVIaS1vZmtYX2VKX3J5RWlaeUpxQXZsMHFSZnU2M29JTk9lMFZueQ?oc=5",
       "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMXJUQkcwMXN3MUhQa2hVb3Z5X2ZJVXFDR01sZjB1Uk5ZMjVPNDdOSFJPVVFnanhUcXVDbzJzVmZNdFJ6cTljZGlheU1XVkdGS2F3UWlvT3RpeTN3bVpweGpjQUZjV05FWDNKcGxlcFBmMmV5dnJFYnpHWXduOHJWcm8xbERwMEtvOUJMeHNrbU9lN1NLUURRU054NTNiWS1Wd3lMT0IzSk55bDZjRkh4aExEVGJ1MENZVnVYSnBzLXlKRUZ3dkE4YWU2bWMxaGZ6TXJIVmh3bw?oc=5",
       "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNFozSkx6RHM1X3ljeFpQaVVMNjY0bnIwYVlfYjR5YUx2YUJyb0dzRTlwR29jVFdqclFCbDloVnFBRGhjd21pV1RKeUNwWUEtbU1ERV9jSFU0RXJQc1NMcGtKS0I2MW9hdHdUYzFUeHM4cGR5QlNHMUV4MW9ZdkNKMnJ6andOWVB2WDJNNXIyci1ZN1NIdnFkRmx5YUNfSzNWR0VacnZXRkVYenhabEZ3VFRnX3VMTl9YdWl2b0FsdS1OanB6bUtRdVptb01iUDJuNWotZHFsT2vSAd4BQVVfeXFMT0JrRlhhN0RJSWlwb1QxOE1URWxzYWhkYUxGRlk5OWtYQi1BSFRicXMwLW55bExtbGlLQ3BjRzl2NnNiOVlMME9RakVILVFSbmlVODZYWVQwM3dGaEJvS3RxdkQ3ak41eUhnbVM0eGRyTkZOZ3ZzTDBBUjZwUDhMSmgwOWFwRVhEenpoV21scXZERk1pcEFFRFd6dVQ2MnE2cWoyVG81SlNWTzVOdGxWSnVibFdYakg4S3ozZFJ2cGZhSWJKUUZfRFBSc09RQ242cUJJcW1EeEdpNjlmYThR?oc=5",
       "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVW5QZVBHcmdaUGxnQUtPMF9STUFwZHE2dl90SmJ6aEJUQTV1N2gzenowdHpMbXJZbVhHMzZidVI1bllxMkJtRW15VDk2U1hiQUJ1V29nbktFd3oyWGZiejYzWUlmRFNWaHFMbk1pMFVzbXhqMW5TQTZPdUlaYmNBbWc2WTVKbzdKTFFrN2pmY0FIVnY4cEQ4d2h2LURDaTFUSTc2aFlfUU5WRDBXSnFhRzJwYl8yaFQ3QmZYMWlzSnZSTFBMWjNVal9oZUM5Zjk5S3pWbW5Ha2nSAd4BQVVfeXFMTWtlRk1IaHJTMVo1YjRNOXRWbmpvWVJpcnpMUmktU080R1F2YV9POFJNWktSejFYRWNVWUt2MU5EaU12b2JlZnRCYzVvS0JIT0E0cWtpSDlrSkMyYzF5eXVHRnJrSTk2MXJCREJ6TmhGT21Kc1puLWo1bVdNdFd4a09uVjJFc0R5aldUSF9HUUhzOHR5eEZTZ1puNTAtSHUxOG5yVzgzdUZCUDhaX2ZoU0gwOTdBaG9LajVVT09TaDBpT3BBc2ZyT2lrUzZrTHoyVmlrZjlDa0Z1NVVtUWhB?oc=5",
       "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUHJtQ00ybHhRanI4UVppeEMyMjhheGRhT0VlWjFWbDNFNXZXV1E3djFfVmp5d3pYOUxiQWU1RUtkZmlpMEd5VUJsbldUa2FaWjZ1MzlyLU5jU1BXSTl1UXZrT1BBUE5yVkxRRmxtcnhneDlndUE1ZUFwUHk4TWZLVk9TVkNmdDhFeHVjSG9yV3JUQUFpZ04xb2FkWXV4VFJqZTRSXzlaem5tbmtNR0ZJY204NlVHMGV2R04wZXlhLXRpWG9OVVkySFRiZ25kbkZlQVFJUHk3eTFpa2hXZmc?oc=5",
+      "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUXRYRGZidVpYS3pjMjFxOFViUVdFVnpac2pSOWZVQVdRSUdfWU1od3pnWUZvWDNJSWRUWDBibWkySkI4TzZCM2d1elhwZWdISFR3RnlPMUF6ZE5MT1JuZVJ2bzhqa2VackswX0J0M2JJLWx1dnIwTENwMGVRdXFyU3ZtWDhxd3U5bXVfa1BYemd5R2ZaNkJhTzhMNExYZ2pUZzlpWUpwUzFRUFVXQ2tEdmI1ZXoxVXhjM2FhYkluMXYxYnh0TVA4YjdPUW1VZmVOSXdvNzRDNkNneHJlVnJXTg?oc=5",
       "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQ0ctcXFxenVfWFVFa3Rma3pTd0tlYzlCNG1udEZYWmNFVF92eDZEbmFEQ0s1UzB0cmk1Z3pvSjFyRXRIU2xBWU9rWS0tc3ZQQ0N5bjFmQjVlY3FYZmZlTWVqYkVWQTh6YVdQLTZrTkdMZ0R1RjRWN2o3ZzRXSmlWX1VVMVpQUlhKRGo4OW84Y1JPZlVOX2t6cGh4eXlHcE5NMlY0V1NPVkllbDc3LVBfeW9xS0c1VVh5WWlFQWp6SVdoVDhmQUk2T3djZ2Q3TFFnTV8taHpDTE00aWtVRW5FRjNR0gHnAUFVX3lxTE0yd2ZZdUVMUG5mMkJRY0ZjTlVWTjVJMlRhS1FLMzJkOFI5akV6WUtjM3BsRnpNZkRSX2hTN0NZYWhfbUFZSVFGYl9MS19qWGVhTXFRbU1WTW5xR0JzV2pQMlFfb3RWXzYzVjFkSUcycjZyR0pXaTdnTEc4LWNuOWx5N0d4WXlXdEM4aXczeTVGRnRQYUFUTEsxVGttcGM0ZE5PbDdWcHAwU1gyT2swMzJFd0h6Y1ROUHFjc3ZLNzgxOXhiMGNGVGRzVEIwbXF2QVloS3pPbFdEYl81NVNuS182cDdGU083Zw?oc=5",
       "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOOVI4bDFvZHhpc01YLWZRd0xCMDZNNUQ1WHdOVWlVT0gwUC1JQjczSk10eUxWUTR0NHF5bGw2ZzBvdEJhbi0yaTh3enJHMEdyRVBHYnV3WWw3LVVwczJVRVUzRzU2Q2o2MUdZSVdXOUdndC1hb0dyamVSdFBacjVhMExZLUFmdDhmMGpUZGZrMDJKNXpTdkMtMWFDMmZqX3pvTm44UVdsM3JRMzNGOWpWSGJUUEh3QzVXX0tqTW0tN3plYm9xSkZPajZGdWtIMDJoZE1pWFFnVXR4UklqWC02SmFYR0FXY290?oc=5",
       "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeUtIcWh4T0ZxaXkzUjlVRWIyQjFCTW9kSDVtdDYxNGlqMVc5RTctRnl4NkVrMllPWUwzcFQ1YmFQcEdDd1dmczVXeUVISi1abUdMYkNMYlpvVVYwb25UWVVlQWRDWTM2V3FKN2dsZTJ3VFlpendYQzRyOTUxRkZzdGtNSWZVQlUyT1ExelFfRkM2dlpVYTVCWEMxVDhaVVMwOFQyZjdJRWVxOTNmdTl4R2gyUlVIeVpndTh3UGJ4T1pRQVR3WDBickR6cFZPWWdGcDQtWS0tVElOeUlDUVJnaTlsdG5EdlAyZ3NZV1hMbzZ2UTZjeU9r0gH8AUFVX3lxTE1HZlo2Qk00SWVueUFpNTNmOEpfaFhNd05MN216NjE3YkpLZUVHcDlicTF4ZndWRHVMMVhZQ2kyZklsWE0ySWphQllMdndYbFBSSHV0M0tEdWMyWkZCZVVwUElVMkM4MzFuWkx6S1Nic09oSHZhXzRrUG5tekpwRHctLWlEdC00S0NNcEQ3T2RIZDZJWTdfS1MzZUZuVVZWQ3BjS0hqSUpyc3VWUmJ1cHhDcnZrT2pkN0tuSGZFVHc0Z2dPQkhtelowWHE4YURrRjg4ZTgxN2xxVkpQOHcxaUtWTDlmR29DZ25yb1cwTlJLc2ZVS0VCTThwVWgwcg?oc=5",
@@ -489,7 +607,7 @@
     },
     "LQQ.PA": {
       "au_dessus_res": false,
-      "croix_mm": "death",
+      "croix_mm": "golden",
       "signe_macd": "neg",
       "silence": false,
       "sous_support": false,
