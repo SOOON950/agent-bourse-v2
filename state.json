@@ -11,13 +11,14 @@
       "18"
     ],
     "2026-12-18": [
-      "13"
+      "13",
+      "18"
     ]
   },
   "red_cooldowns": {
     "AL2SI.PA": {
-      "ts": 1797603221.1686177,
-      "variation": -9.846940530135855
+      "ts": 1797620470.9059758,
+      "variation": -13.571430253565445
     },
     "ALHAF.PA": {
       "ts": 1797603221.1686199,
@@ -40,16 +41,16 @@
       "variation": 22.93750000000001
     },
     "LQQ.PA": {
-      "ts": 1797578570.1884043,
-      "variation": 10.14530785740752
+      "ts": 1797620470.9059796,
+      "variation": 3.719995946827274
     },
     "SIVE.ST": {
       "ts": 1797578570.1884015,
       "variation": 15.542764607765362
     },
     "VU.PA": {
-      "ts": 1797603221.168621,
-      "variation": 8.403908794788277
+      "ts": 1797620470.905978,
+      "variation": 8.469055374592834
     }
   },
   "seen_news": {
@@ -490,7 +491,7 @@
       "zone_rsi": "neutre"
     },
     "LQQ.PA": {
-      "au_dessus_res": false,
+      "au_dessus_res": true,
       "croix_mm": "death",
       "signe_macd": "neg",
       "silence": false,
@@ -511,7 +512,7 @@
       "signe_macd": "pos",
       "silence": false,
       "sous_support": false,
-      "zone_rsi": "neutre"
+      "zone_rsi": "surachat"
     }
   }
 }
