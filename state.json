@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "last_digest_date": "2026-12-30",
+  "last_digest_date": "2027-01-01",
   "orange_queue": [
     {
       "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMXJUQkcwMXN3MUhQa2hVb3Z5X2ZJVXFDR01sZjB1Uk5ZMjVPNDdOSFJPVVFnanhUcXVDbzJzVmZNdFJ6cTljZGlheU1XVkdGS2F3UWlvT3RpeTN3bVpweGpjQUZjV05FWDNKcGxlcFBmMmV5dnJFYnpHWXduOHJWcm8xbERwMEtvOUJMeHNrbU9lN1NLUURRU054NTNiWS1Wd3lMT0IzSk55bDZjRkh4aExEVGJ1MENZVnVYSnBzLXlKRUZ3dkE4YWU2bWMxaGZ6TXJIVmh3bw?oc=5",
@@ -168,6 +168,125 @@
       "nom": "Sivers Semiconductors",
       "ticker": "SIVE.ST",
       "titre": "Sivers Semiconductors remporte une commande auprès d'ALL.SPACE - Bourse Direct",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ3dYYXViR01BTDEtWW94Ul9zd1diZmhiekFvYXF6TGhjZUJZdDRpVjFqdUxqUGlLcFlRakkzWUVSd0UtWXp3VTBPRHA5NmtESEdnMndNWHl1aXNaSUdON2w1c3ZMNU13TnBlNWFabXNfUXMtOC0zWWtYcklVbTJnZ0NwM2tkUDFfOW10d3Z1TC1ubE96X1VrRDVQbjNSWERFNDBDR3NweWNYX2RhSmhjY3llRXNrdWJVOHZNUnRvZ3hvMENu?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "L'action 2CRSI efface sa chute d'après l'AG, mais reste à -35 % sur trois mois - Idéal Investisseur",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPc2pCQUZQb011Z2VSbk5KTEZrcy1KYjJHdU5oeW1Fc2J6T2hlWmxaMzZOa1I3bk84bXlFMzVIYTlENVgzaDA5TzUxTFR6alllc09RNGJHMk1BcE9QV0RjMUl0c0FxTVpTRmFpTUxCdDA2a2xJOXYwOUkyN09iNnJUYlFfTkVqTkpxVzdTQTRLQy1mU1V0TGFzY3ZCTm9pUEZPMnJMWHlLY3VBNEJoOVl2X25xT3VNTFBPNVhHaFpsUTFMcWN5QUZoUV9VVTBqSWRoRFJwUlk4WTBqVTV1OUlYOU40SFRpaGprUjJvZVBXUmI5V3BMVFNlSHgyMFFFVldMdy15LTlieGpIdjFfUXpVUndhbWtpYzFFN3FucWtlc1JnY3lISVo4VXRhRDY2eS1VUW1IVEdOelNFbWdndGpyUzB2NGxINktsUGR2U201WGJfeHVsS202UXNjSC1lU2RrUWpaVkllbjBURU0?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "2crsi : Après avoir perdu 43% en Bourse sur des accusations de fraude, le fabricant français de serveurs pour l'IA 2CRSi voit ses comptes remis en cause par son auditeur, son action plonge de 50% - BFM Bourse",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Iai05empDS0VnRDFOdUxRQk5lcU5UVHBqbmZ0ZmZiaEJZUGVhOWNjT01XYkp4MUdQNlhxekdkRTQ5WERyTkhNbUN0cnVtUTk5R0Zsb05pZG13WG9vMXdN?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "Action 2CRSi : faut-il investir en Bourse fin 2026 ? - Cafédelabourse",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUHRkZzI3UmZXV0RCbTA4clBLRVNURFJBcGJ5bDlYTVdGV1N2ZUEzZ3hXSFo2YXFTRVZSbTRfS2dGSFdvU1NyelhXWjktTC00YUFCMEJmN2VBMHZ0SzBCQWJaX3lOVklOS1BqOEVoQUNvT3RnR0JGN1FKSVh6T3BYVjc4U3J3NGdUQ18taEw0bFFPZzRnYjgwUVR0QXUyTW5rSkZEbEg0TzdIbzBCcndXbGlRMkZPUjdCaExkVHlFdUh2YXJUOVg0?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "L'action 2CRSI rebondit sans effacer sa chute d'après l'AG, à -8 % en sept jours - Idéal Investisseur",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU0dudnJfVzlzSUR6NmhEenZ0aXV2clhRY25SRm1oU1NULUdfMEY3aDN3THRIdXQwampldGpCM3pfcTI4QTJpclhwaVlsdU5xc3htN3JSelU0UUhnV1FqSTVieTdLcVBIbFBIVzNrVkpueUg0Sk5GTnJLS1R2VVAya3lKRkJ0WUVlNjgtVGhua2g4NTRKdUNIeER6OGY1UktEQmE4cXhBNXdJMFBFSy1vZnE4SWk?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "L'action 2CRSI rebondit de 3,5 % mais reste à -38 % sur trois mois - Idéal Investisseur",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYXhmSWlyQUhmM1gwTzV3dUExc3lGTE1ZbmgtQXI3czNQY2VhdER5Ylh6eVNCY19nQ0dlV1MzNC1YcFlVMTJzMkptdHF3Q2ZDMUtUWmtxSGVrbXNzTW5QSDVvNkJvSHBqemlEcHQ5NTJjeVJKbU5sMmJBTTE2SGE1TVh1eEFKWVdUSXdha2RSdWkteGxWbkxVS3VtRzcyczNtR2VLMVhnSWc5RzVaX3EyMzhKem5JMzNYZXRjanVDWTJXQlE?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "L'action 2CRSI revient sur ses 20,14 € du 3 décembre après un aller-retour - Idéal Investisseur",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdUxucEtSQTFXdU5KOVJxX1VRdE5CWUdpWnpVWlI0UTVyc1VZM2pBdEs5N0FlbE9MT1lxZ19LY3RibWlFR3dvT2RILUdRbWNCRVVvNV93b1NFYTY4Y3hRQjBONl9WVkRvSHlHVXpoRE9XRF9lSndabmdZamZFdlJ5dlFpT0ppZHJrM3dNMUJudlR0WTc3QnBEajhudDgxOGVycXFPM0FEaGZ6c1FsczF5aVZYREJ0YUZBeVhYODZPcw?oc=5",
+      "nom": "2CRSI",
+      "ticker": "AL2SI.PA",
+      "titre": "L'action 2CRSI cède 2,5 % dans le repli général, mais garde +65 % sur un an - Idéal Investisseur",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMC13TER3WTU4dEhyWkpMNl9oUGJVVTlkdkRsWEExNnNUUDJoRWs0SUNzSVhESDhHOWxFOG12Y01GYjRWQ1RXZ19hbXFtS0NQdjNxVWdUVFFCZUZQZEthWlBFSmNTeWtXMlJSUnpvWFFBUHFCaHZBdFZ4TkhMUTF5NmNabU1FdmdKWTczendERGYxekRtWlA3RmRXRzVJNFFNaUppenJuY1dPUnhZRnFscW92b1pTY2JzZXZxSllFZ3dXM2FFclk3N1dnY0ZpRUZ4dVlqeXB5WHJUUQ?oc=5",
+      "nom": "Haffner Energy",
+      "ticker": "ALHAF.PA",
+      "titre": "Haffner Energy : commercialisera l'hydrogène produit à Marolles via une station HRS - Boursier.com",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPS0l2UjItY1ZadWJIeFZGMXVMTFptdE1EQWRKWGxtd3B4eXo4RFZuVmVDLUk0b2h1Z3hvUi1VV3dJcXZTakRxQ3dqZmpfMkZBb2I0YWJib3BoQnk0aHZRM3o0anY3LXZKRmdaa1hGeWxjZDhxeGVmdXpMOGcxTWNvSGhkeFRrTW4wZGNxYzh1V3FJeTFqczdmOVJzSjlOVUMtMlFZX3pYTHUwZkY0VVRGcjc3bVVXWFgyYXUyb3lFZmQ0VlVYUFNpdGNYUlVpa0dxcHJYMldWODdqcG1DdGhvWkc3Tl81V0nSAewBQVVfeXFMTUsxaW5FTEFPZ1VIYlNvWlpyLUhrb1AxdWZweXBIUk9sOUlkZVpFUGRxdGZ2OGJLalRybG1oOXdzeFhPSFdwZC1PTVFqR251WVB5SmpDRjRqaHg1bVZrYjZRZF9wd0RIb2NkYW1ZU2Fkdi1STDJUVHFKMlpvTTlRZmJ2aUVmVjc5UG0zQUdyZUZ1VG5ldmQyQjhBR2d4M2xDV2M2SDM5UWFoOU55a3k0bUU2SVRkRjNMUTU1N0cwVm5MbWZRTFFCV2tfT0p6cTIxcnFJRnJ5MkJES25OVUZOSWF4WnI5T2Q5RnBLZnM?oc=5",
+      "nom": "Haffner Energy",
+      "ticker": "ALHAF.PA",
+      "titre": "Haffner Energy : une station HRS à Marolles pour générer de nouveaux revenus - Boursorama",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPekV4amxqZFBqZVQxZHhuV1FIMlh1aUJZREFma2h6VC00YmhoQTBaZkZPMFF1Wmg5emtZOWJkb0sxd1RoYzAwQ3NJOXBxQ1RHdXZndGQ0eDlSUXFYOC1uNXZ2MFlSM053elhPX043VmNuSnh6Q3diUVpaMVNlWHZHRWxuLXdEckJoUk9odTEyc2FVRXhSQ1hPZEdzZVlPLVo5dzBnLThKRFBudi1oaHFhSlcxU2tVMFJJREdwLXMzd3pac3E1X042TEx0UlNKbVk1S0l6V2hXMzJzOVE?oc=5",
+      "nom": "Median Technologies",
+      "ticker": "ALMDT.PA",
+      "titre": "Median Technologies : son innovation contre le cancer du poumon saluée par Emmanuel Macron - Idéal Investisseur",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOHlNQVIwQTh0cmIySDcyejFyYUxaZEJYdWhXTGlweDlQcjJ2Wno0MW1FTEYwMko1emZjNkgyVmRJMXVzRTJOSk93Ul96ZlFIVERjUWpYMjlvZ3VHUWpaYU1JcWUwSnB0eFg2UGFTb0dmeXJ5bVUwM3hidDlKOGVmdzVpNy1laXloTUlaSklrSHF1RDNxLS1CLVZxN3ZHbUM1Q3BXaEJOZ3hRS0kyN00wT3hkUFNFcDFCbUZUeG9KS1E5Z0V5VEptb2JtY3ZTT25aMkMxRVJn?oc=5",
+      "nom": "Median Technologies",
+      "ticker": "ALMDT.PA",
+      "titre": "Median Technologies s'assure une visibilité financière jusqu'en 2028 - Investir Les Echos",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zR3EyZ1ZLNDhUM3E4MWFpYnF4TWY3U3pQeWlkY2h6RFRtODNfTm50bU85NjJvTGV0d295eDJLOGtkdU5VTmVPalZGWTBiLVJ5RlRRbXRNU0JPY0VpUVdv?oc=5",
+      "nom": "Median Technologies",
+      "ticker": "ALMDT.PA",
+      "titre": "Action Median Technologies | Cours | Dividende | Actus (A1JCLB, FR0011049824) - extraETF",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTWY0UWY1TzdSZGsxMnBSaTE5M01JWGhmV201NkFMVW9XQnZLaERVR0tDOUFCc2dPU3ZoNGZjX1Z1aUJxRjhnd2JhUm9qb1c3dDYtM25jbDY1VDg3QVdxQzdaUWIxYXNpWlZoMERpelJnNWMyQ2ZFVUVWR0NMbC1tR1YzakZUbHc3OWxqLTlJS2F3V2RmUGJvbkNjdkptS2ViWXViOHBwR1VkLTBBVi01TlktUXlpb0pRdnJJNGExdld3WmVDZ3RiMTFsVU54TlRpdDQ2OGx2a2_SAd4BQVVfeXFMTWctRXNTZTBRV2J2ekFwSm1ZMVhINmhUeERGbHVWUVVveHhUZW9OMjdkeXhHb2tTQTAyS3NGZU1WdDJYM29MbVZoRkk5LTZzQlN4a2dZZWJBR0FjTnFubXRTWm5OdEMtWFNHMWZNcWxyVTg3UVQ2NVNiemxDRDAzLU1fWThOaVZtOFlQNS1aTGZWcERkT1JuZXNvdFNQNWdjT053VVdqZ2tUeTBCZWZIMlExS1ZoNVZfWkd1RTRZMkxoVnA2WmdTUWRrQ29vZXJOaEdBR3A5QWdJdGZkR2JB?oc=5",
+      "nom": "Median Technologies",
+      "ticker": "ALMDT.PA",
+      "titre": "Median Technologies : l'augmentation de capital déjà sursouscrite - Boursorama",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YTzVISmZrdDRkaWJoTUVXX2laQk1mbWhDeTZYYkZsMFk1d0dxRFlpamhGelppX0ZBa05sZkhHVmtfUUlQRmVvUm5KOVk3ZEI3bnBZSjMtZnJBYzBLTENZ?oc=5",
+      "nom": "Median Technologies",
+      "ticker": "ALMDT.PA",
+      "titre": "Prix et graphique des bons de souscription d'actions MDTBS - EURONEXT:MDTBS - TradingView",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTmFSLTE1WEZfNk9lM0pnRzc3MjlDZndzaWVVNXZzMTBEMklNZWVOU3RQVnVralp5andQV1hXUXE0b1JLZW1oUUxnb2Rza0xTRWJCRUZpc2swUVRhcUhONGhGUDBmUFd0Wmd4aUU0ejhlbkNsNWFRcEFPVW9Ca2FXUDVEM21hRzl5NHRWQmlZblN2RUlha25HWFZra3FEZV93cHBpMU5ycy1MNkZiWTBqaXdxT0IzeGM2Z1lMcFlTSXhNeEt2TWlrTFlsRkhaelFUc3ZOWWdn?oc=5",
+      "nom": "Median Technologies",
+      "ticker": "ALMDT.PA",
+      "titre": "Median Technologies : son logiciel Eyonis LCS affiche 93,3 % de sensibilité au Chest 2026 - Idéal Investisseur",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBRVk9VaEdOb3IzZVNtajJ2RzAxODg5alJMWlJZU2VxeGpudUpqZXp5dng1SXpKSlQ0bmFucXAteFJDNWtxSTdQdmNZeTJodFRt?oc=5",
+      "nom": "Vusion Group",
+      "ticker": "VU.PA",
+      "titre": "VUSION Cours Action VU, Cotation Bourse Euronext Paris - Boursorama",
+      "type": "actu"
+    },
+    {
+      "lien": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxPLUVnUkQtWVE1QzlsdVliZlY2YWRxdFZTVUhEX0ZGWnJURmw0anRiX1ZnZk1oalA5c0FZN2FucVZpR2pUaElONnItUVFwSlExMUFtSkk3MUNadHEycG9BaTIzdmgzY183eGRCVDN1dEhxLUNTVlNWSmpXZU5CUGdZeEFNMjlseGNFODNnVzhXeFVzaXJxWng0dHU0UFJQZGh5UVdHbl83YUphV2NEaVZQQ1RGa3BnZXRWTTVHc0E3U0tyNXZGZXoxc0Z1ZzRhNkUyemd1OUZBQTk3UFNUSElaOFpZTV91NmRBQ0IxUEV0WE9IY1RzYWRQNjJlSmJBM3JsczdGT0J0bFBUenlzcF9Bb1BERmhPTllqZXpGdmtJRklydXNuVGxuWWVlR2RISkdwMlhvbWJTSmhwclByWDZzZ3VRTnJQYllTM05hSGR0WG8yS24ybVYyNTVBb2hLRzJpUUp3UDRScVJRU3loMndN?oc=5",
+      "nom": "Vusion Group",
+      "ticker": "VU.PA",
+      "titre": "Vusion (ex-ses imagotag) : En pleine opération de reconquête d'un marché anxieux de l'après-contrat avec Walmart, Vusion rassure sur ses commandes et bondit de 15% en Bourse - BFM Bourse",
       "type": "actu"
     }
   ],
